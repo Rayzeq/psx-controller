@@ -1,0 +1,11 @@
+[package]
+name = "psx-bridge"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+bitflags = "2.6.0"
+thiserror = { version = "1.0.63", optional = true }
+
+[features]
+std = ["dep:thiserror"]

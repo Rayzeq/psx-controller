@@ -1,0 +1,13 @@
+[package]
+name = "psx-bridge-linux"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+anyhow = "1.0.86"
+async-stream = "0.3.5"
+evdev = { version = "0.12.2", git = "https://github.com/emberian/evdev.git", features = ["tokio", "stream-trait"] }
+futures = "0.3.30"
+psx-bridge = { version = "0.1.0", path = "../psx-bridge", features = ["std"] }
+tokio = { version = "1.38.1", features = ["full"] }
+tokio-serial = { version = "5.4.4", features = ["libudev"] }

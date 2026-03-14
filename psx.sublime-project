@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "psx-lib"
+		},
+		{
+			"path": "psx-bridge-arduino"
+		},
+		{
+			"path": "psx-bridge"
+		},
+		{
+			"path": "psx-bridge-linux"
+		}
+	]
+}
